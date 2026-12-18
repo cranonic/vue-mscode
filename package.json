@@ -1,0 +1,15 @@
+{
+  "name": "language-support-vue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vue SFC language support powered by @vue/language-server (Volar)",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "msce build",
+    "package": "msce package",
+    "validate": "msce validate"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "language-support.vue",
+  "name": "Vue",
+  "publisher": "Dev. Sourav Chand",
+  "description": "Vue SFC language support powered by @vue/language-server (Volar) in Alpine/Termux — <template>, <script setup>, <style>, TypeScript IntelliSense, diagnostics, formatting, and Vue snippets.",
+  "version": "0.1.0",
+  "category": "Language Support",
+  "tags": ["vue", "volar", "sfc", "vite", "nuxt", "typescript", "lsp"],
+  "permissions": ["terminal.exec"],
+  "activates": ["vue"],
+  "icon": "image/icon.png",
+  "iconColor": "#42b883",
+  "iconLetter": "V",
+  "main": "dist/main.js",
+  "source": "main.js",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE.txt",
+  "contributes": {
+    "languages": [
+      {
+        "id": "vue",
+        "extensions": [".vue"],
+        "aliases": ["Vue", "vue"]
+      }
+    ],
+    "snippets": [
+      {
+        "language": "vue",
+        "path": "./snippets/vue.json"
+      }
+    ],
+    "commands": [
+      { "id": "vue.lspActions", "title": "Vue: Language Server Controls", "icon": "code" },
+      { "id": "vue.startLanguageServer", "title": "Vue: Start Language Server", "icon": "play" },
+      { "id": "vue.stopLanguageServer", "title": "Vue: Stop Language Server", "icon": "debug-stop" },
+      { "id": "vue.restartLanguageServer", "title": "Vue: Restart Language Server", "icon": "refresh" },
+      { "id": "vue.selectServerMode", "title": "Vue: Language Server Mode", "icon": "settings" },
+      { "id": "vue.openServerLog", "title": "Vue: Open Server Log", "icon": "output" },
+      { "id": "vue.detectProject", "title": "Vue: Detect Project Setup", "icon": "search" },
+      { "id": "vue.runDevServer", "title": "Vue: Run Dev Server", "icon": "play" },
+      { "id": "vue.openPreview", "title": "Vue: Open Preview Browser", "icon": "globe" },
+      { "id": "vue.createProject", "title": "Vue: Create New Vue App", "icon": "add" },
+      { "id": "vue.expandEmmet", "title": "Vue: Expand Emmet Abbreviation", "icon": "symbol-keyword" }
+    ],
+    "configuration": "settings.json"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "Vue Base SFC (Options API)": {
+    "prefix": "vbase",
+    "body": [
+      "<template>",
+      "  <div>",
+      "    $0",
+      "  </div>",
+      "</template>",
+      "",
+      "<script>",
+      "export default {",
+      "  name: '${1:ComponentName}',",
+      "  data() {",
+      "    return {",
+      "      ",
+      "    }",
+      "  },",
+      "}",
+      "</script>",
+      "",
+      "<style scoped>",
+      "",
+      "</style>"
+    ],
+    "description": "Vue Single File Component with Options API"
+  },
+  "Vue 3 Base SFC (script setup)": {
+    "prefix": "vbase-3",
+    "body": [
+      "<template>",
+      "  <div>",
+      "    $0",
+      "  </div>",
+      "</template>",
+      "",
+      "<script setup>",
+      "",
+      "</script>",
+      "",
+      "<style scoped>",
+      "",
+      "</style>"
+    ],
+    "description": "Vue 3 Single File Component with <script setup>"
+  },
+  "Vue 3 Script Setup TypeScript": {
+    "prefix": "vsetup",
+    "body": [
+      "<script setup lang=\"ts\">",
+      "$0",
+      "</script>"
+    ],
+    "description": "Vue 3 <script setup lang=\"ts\"> block"
+  },
+  "Vue 3 defineProps": {
+    "prefix": "vdefineProps",
+    "body": [
+      "const props = defineProps<{",
+      "  ${1:title}: ${2:string}",
+      "}>()$0"
+    ],
+    "description": "Vue 3 TypeScript defineProps macro"
+  },
+  "Vue 3 defineEmits": {
+    "prefix": "vdefineEmits",
+    "body": [
+      "const emit = defineEmits<{",
+      "  (e: '${1:change}', value: ${2:string}): void",
+      "}>()$0"
+    ],
+    "description": "Vue 3 TypeScript defineEmits macro"
+  },
+  "Vue 3 defineExpose": {
+    "prefix": "vdefineExpose",
+    "body": [
+      "defineExpose({",
+      "  $0",
+      "})"
+    ],
+    "description": "Vue 3 defineExpose macro"
+  },
+  "Vue 3 defineModel": {
+    "prefix": "vdefineModel",
+    "body": [
+      "const ${1:modelValue} = defineModel<${2:string}>()$0"
+    ],
+    "description": "Vue 3.4+ defineModel macro"
+  },
+  "Vue ref": {
+    "prefix": "vref",
+    "body": [
+      "const ${1:state} = ref(${2:null})$0"
+    ],
+    "description": "Vue Composition API ref()"
+  },
+  "Vue reactive": {
+    "prefix": "vreactive",
+    "body": [
+      "const ${1:state} = reactive({",
+      "  $0",
+      "})"
+    ],
+    "description": "Vue Composition API reactive()"
+  },
+  "Vue computed": {
+    "prefix": "vcomputed",
+    "body": [
+      "const ${1:derived} = computed(() => {",
+      "  return $0",
+      "})"
+    ],
+    "description": "Vue Composition API computed()"
+  },
+  "Vue watch": {
+    "prefix": "vwatch",
+    "body": [
+      "watch(${1:source}, (${2:newValue}, ${3:oldValue}) => {",
+      "  $0",
+      "})"
+    ],
+    "description": "Vue Composition API watch()"
+  },
+  "Vue onMounted": {
+    "prefix": "vonMounted",
+    "body": [
+      "onMounted(() => {",
+      "  $0",
+      "})"
+    ],
+    "description": "Vue Composition API onMounted() hook"
+  },
+  "Vue provide": {
+    "prefix": "vprovide",
+    "body": [
+      "provide('${1:key}', ${2:value})$0"
+    ],
+    "description": "Vue Composition API provide()"
+  },
+  "Vue inject": {
+    "prefix": "vinject",
+    "body": [
+      "const ${1:value} = inject('${2:key}')$0"
+    ],
+    "description": "Vue Composition API inject()"
+  }
+}

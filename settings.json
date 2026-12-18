@@ -1,0 +1,132 @@
+{
+  "vue.statusBar.enabled": {
+    "title": "Show Vue Status Bar Item",
+    "type": "boolean",
+    "default": true,
+    "description": "Show the {Vue} language server status indicator in the status bar.",
+    "subCategory": "Vue > Status Bar",
+    "order": 1
+  },
+  "vue.statusBar.showMode": {
+    "title": "Show Server Mode in Status Bar",
+    "type": "boolean",
+    "default": true,
+    "description": "Show the active transport badge in the {Vue} status bar item.",
+    "subCategory": "Vue > Status Bar",
+    "order": 2
+  },
+  "vue.server.mode": {
+    "title": "Language Server Mode",
+    "type": "select",
+    "default": "terminal",
+    "enum": ["terminal"],
+    "enumDescriptions": [
+      "External @vue/language-server (Volar) running in Alpine (proot) / native terminal"
+    ],
+    "description": "Transport mode for Vue SFC language features (requires terminal Node.js runtime).",
+    "subCategory": "Vue > Server",
+    "order": 10
+  },
+  "vue.server.hybridMode": {
+    "title": "Hybrid Mode (Split Vue + TS Server)",
+    "type": "boolean",
+    "default": false,
+    "description": "Run Volar in hybrid mode alongside a separate TypeScript server (disabled by default on mobile to run a single server process).",
+    "subCategory": "Vue > Server",
+    "order": 11
+  },
+  "vue.server.idleStopMs": {
+    "title": "Idle Auto-Stop Timeout (ms)",
+    "type": "number",
+    "default": 300000,
+    "minimum": 0,
+    "maximum": 3600000,
+    "description": "Stop the background Vue language server after all .vue files are closed (0 disables auto-stop; default 300000 ms = 5 min).",
+    "subCategory": "Vue > Server",
+    "order": 12
+  },
+  "vue.trace.server": {
+    "title": "Trace Server Messages",
+    "type": "select",
+    "default": "off",
+    "enum": ["off", "messages", "verbose"],
+    "description": "Log level for JSON-RPC communication between Mono Studio and @vue/language-server.",
+    "subCategory": "Vue > Server",
+    "order": 13
+  },
+  "vue.server.tsdk": {
+    "title": "TypeScript SDK (tsdk) Path",
+    "type": "string",
+    "default": "",
+    "description": "Optional path to the TypeScript lib folder used by @vue/language-server (auto-detected when empty).",
+    "subCategory": "Vue > Server",
+    "order": 14
+  },
+  "vue.inlayHints.enabled": {
+    "title": "Enable Vue Inlay Hints",
+    "type": "boolean",
+    "default": true,
+    "description": "Show destructured prop, missing prop, inline handler, and v-bind shorthand inlay hints (disabled automatically when TypeScript memory cap is below 768 MB).",
+    "subCategory": "Vue > Inlay Hints",
+    "order": 20
+  },
+  "vue.semanticTokens.enabled": {
+    "title": "Enable Semantic Highlighting",
+    "type": "boolean",
+    "default": false,
+    "description": "Request full semantic tokens from @vue/language-server (off by default on mobile for smoother editing).",
+    "subCategory": "Vue > Highlighting",
+    "order": 25
+  },
+  "vue.complete.casing.tags": {
+    "title": "Tag Completion Casing",
+    "type": "select",
+    "default": "autoKebab",
+    "enum": ["autoKebab", "autoPascal", "kebab", "pascal"],
+    "description": "Preferred casing for template component tag completions.",
+    "subCategory": "Vue > Complete",
+    "order": 30
+  },
+  "vue.complete.casing.props": {
+    "title": "Prop Completion Casing",
+    "type": "select",
+    "default": "autoKebab",
+    "enum": ["autoKebab", "autoPascal", "kebab", "pascal"],
+    "description": "Preferred casing for component prop completions in templates.",
+    "subCategory": "Vue > Complete",
+    "order": 31
+  },
+  "vue.suggest.componentNameCasing": {
+    "title": "Component Name Casing Suggestion",
+    "type": "select",
+    "default": "preferKebabCase",
+    "enum": ["preferKebabCase", "preferPascalCase", "alwaysKebabCase", "alwaysPascalCase"],
+    "description": "Preferred component tag casing convention suggested in Vue templates.",
+    "subCategory": "Vue > Suggest",
+    "order": 35
+  },
+  "vue.autoInsert.dotValue": {
+    "title": "Auto Insert .value for Refs",
+    "type": "boolean",
+    "default": true,
+    "description": "Automatically append .value when accessing Vue Ref variables inside script blocks.",
+    "subCategory": "Vue > Editor",
+    "order": 40
+  },
+  "vue.codeActions.enabled": {
+    "title": "Enable Vue Code Actions",
+    "type": "boolean",
+    "default": true,
+    "description": "Enable quick fixes and refactors from @vue/language-server.",
+    "subCategory": "Vue > Code Actions",
+    "order": 45
+  },
+  "vue.format.enable": {
+    "title": "Enable Vue Formatting",
+    "type": "boolean",
+    "default": true,
+    "description": "Allow @vue/language-server to format .vue SFC documents.",
+    "subCategory": "Vue > Format",
+    "order": 50
+  }
+}
